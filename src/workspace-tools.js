@@ -186,7 +186,7 @@ export function registerWorkspaceTools(server, options = {}) {
   ]) register(server, name, { title, description: description + ' Reads saved evidence only. No fresh check or collection settings change.',
     inputSchema: { ...siteInput, ...periodInput } }, ({ siteId, ...input }) => client.get(`/v1/developer/sites/${siteId}/${path}`, input));
   for (const [name, path, title, description] of [
-    ['get_google_search_performance', 'search', 'Read saved Google Search Console performance', 'Use for Google Search clicks, impressions, pages and queries.'],
+    ['get_google_search_performance', 'search', 'Read saved Google Search Console performance', 'Use for Google Search clicks, impressions, pages and queries. When the saved generativeAi scope is available, it includes separately reported Google AI Overviews and AI Mode clicks, impressions, CTR and leading pages. Overall search includes the AI results. The AI scope has no position or query breakdown.'],
     ['get_google_search_opportunities', 'search/opportunities', 'Read saved Google Search page opportunities', 'Use for existing pages worth reviewing from saved GSC evidence; these are candidates, not confirmed problems or guaranteed improvements.'],
   ]) register(server, name, { title,
     description: description + ' Requires separately authorized search permission and an existing GSC connection. Finalized Pacific dates, newest three days excluded. Choose 7 or 28 days; not today or an exact 30-day report. No Google import, inspection or paid research.',
