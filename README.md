@@ -2,6 +2,8 @@
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/kopachlager-prerenderbuddy-mcp-1gu74q?v=d49341708786317c8c7b04ead9ec58d2)](https://m8ven.ai/mcp/kopachlager-prerenderbuddy-mcp-1gu74q?s=readme)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kopachlager-prerenderbuddy-mcp-ad07fadd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kopachlager-prerenderbuddy-mcp-ad07fadd)
+
 The MCP companion to the Prerender Buddy AI visibility and crawler-readiness
 platform. It checks what public crawlers can read and can optionally retrieve
 evidence from a Prerender Buddy workspace, with optional confirmed article generation.
